@@ -1,4 +1,4 @@
-----------------------homework----------------------------
+----------------------homework------------------------------
 CREATE TABLE "contacts"(
     "id" CHAR(255) NOT NULL,
     "partner_id" CHAR(255) NOT NULL,
